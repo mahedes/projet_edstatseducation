@@ -1,0 +1,17 @@
+[project]
+name = "projet_EdStatsEducation_OC"
+version = "0.1.0"
+description = "Projet d'analyse de données"
+requires-python = ">=3.13"
+
+dependencies = [
+    "numpy>=2.0",
+    "pandas>=2.2",
+    "matplotlib>=3.9",
+    "seaborn>=0.13",
+    "scikit-learn>=1.5",
+    "pycountry>=24.6",
+    "jupyter>=1.1.1",
+    "jupyterlab>=4.5.6",
+]
+
